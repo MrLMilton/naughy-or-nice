@@ -152,7 +152,7 @@ namespace naughy_or_nice
         }
         static string[] File()
         {
-            StreamReader FileToRead = new StreamReader("C:/Users/langb/OneDrive - Heckmondwike Grammar School/Lessons/KS4 GCSE/3.2 Programming/ChristmasNames Y10.txt");
+            StreamReader FileToRead = new StreamReader("C:/Users/langb/OneDrive - Heckmondwike Grammar School/Lessons/KS4 GCSE/3.2 Programming/10BCs.txt");
             string NamesfromFileString = FileToRead.ReadToEnd();
             string[] namesFromFile = (NamesfromFileString.Split(','));
             for (int i = 0; i < namesFromFile.Length; i++)
